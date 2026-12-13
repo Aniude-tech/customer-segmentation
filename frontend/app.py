@@ -16,7 +16,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
+API_URL = os.getenv("API_URL", "https://customer-segmetation-ux1b.vercel.app").rstrip("/")
 
 BASE_DIR = Path(__file__).resolve().parent
 EDA_DIR = (
@@ -44,7 +44,8 @@ st.markdown("""
 
 /* Main background */
 .stApp {
-    background-color: #f1f5f9;
+    background-color: #1e293b;
+    color: #ffffff;
 }
 
 /* Content spacing */
