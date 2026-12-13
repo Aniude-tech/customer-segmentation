@@ -27,3 +27,7 @@ backend/data/processed/returns_and_adjustments.csv
 backend/data/processed/transactions_without_customer_id.csv
 backend/data/processed/zero_price_transactions.csv
 backend/data/processed/customer_transactions_cleaned.csv
+
+# AI coding assistant files
+.agent/
+.claude/
