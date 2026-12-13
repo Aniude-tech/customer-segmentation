@@ -19,3 +19,10 @@ backend/data/*.csv
 # Temporary files
 *.log
 .DS_Store
+# Exclude processed transaction data
+backend/data/processed/cancellations.csv
+backend/data/processed/customer_transactions_cleaned.csv
+backend/data/processed/non_product_transactions.csv
+backend/data/processed/returns_and_adjustments.csv
+backend/data/processed/transactions_without_customer_id.csv
+backend/data/processed/zero_price_transactions.csv
