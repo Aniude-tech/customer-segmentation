@@ -29,5 +29,5 @@ backend/data/processed/zero_price_transactions.csv
 backend/data/processed/customer_transactions_cleaned.csv
 
 # AI coding assistant files
-.agent/
+.agents/
 .claude/
