@@ -1,0 +1,31 @@
+
+# Data manipulation
+pandas
+numpy
+
+# Machine learning and clustering
+scikit-learn
+scipy
+
+# Model saving and loading
+joblib
+
+# Excel data handling
+openpyxl
+
+# API development
+fastapi
+uvicorn
+
+# Environment variables
+python-dotenv
+
+# Data visualisation
+matplotlib
+seaborn
+plotly
+
+# Notebook development
+jupyter
+ipykernel
+

@@ -1,0 +1,10 @@
+Stage,Rows
+Original dataset,1067371
+After duplicate removal,1033036
+Cancellation transactions,19104
+Negative quantity transactions,3393
+Zero-price transactions,2621
+Negative-price transactions,5
+Non-product transactions,4465
+Missing CustomerID,226839
+Final customer transactions,776609

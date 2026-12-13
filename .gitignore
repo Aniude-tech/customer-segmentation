@@ -1,0 +1,21 @@
+
+# Virtual environments
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+backend/data/*.xlsx
+backend/data/*.csv
+
+# Temporary files
+*.log
+.DS_Store
